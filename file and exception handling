@@ -1,0 +1,50 @@
+
+students = ["Hamza", "Rahul", "Arun", "Kumar", "Vijay"]
+
+try:
+    index = int(input("Enter index number (0-4): "))
+
+    print("Student Name:", students[index])
+
+except ValueError:
+    print("Invalid input! Please enter a number.")
+
+except IndexError:
+    print("Invalid index! Please enter an index between 0 and 4.")
+
+
+name = input("Enter student name: ")
+age = input("Enter student age: ")
+course = input("Enter course name: ")
+file = open("student.txt", "w")
+file.write("Student Name: " + name + "\n")
+file.write("Age: " + age + "\n")
+file.write("Course: " + course + "\n")
+file.close()
+
+file = open("student.txt", "r")
+print("\n----- Student Details -----")
+print(file.read())
+file.close()
+
+
+
+file = open("notes.txt", "w")
+file.write("Python is a programming language.\n")
+file.write("Python is easy to learn.\n")
+file.write("Python supports OOP concepts.\n")
+file.write("Python is used in web development.\n")
+file.write("Python is used in data science.\n")
+file.close()
+
+file = open("notes.txt", "r")
+print("----- Notes -----")
+content = file.read()
+print(content)
+lines = content.splitlines()
+print("Total Number of Lines:", len(lines))
+file.close()
+
+
+
+    
